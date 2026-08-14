@@ -1,0 +1,6 @@
+{
+  "name": "NoxApex — Portfolio",
+  "description": "NoxApex — A modern developer portfolio showcasing websites, digital experiences, and creative technology projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
